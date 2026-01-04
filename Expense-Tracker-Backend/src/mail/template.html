@@ -1,0 +1,98 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Update</title>
+  <style>
+    /* CLIENT-SPECIFIC STYLES */
+    body,table,td,a{ -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%; }
+    table,td{ mso-table-lspace:0pt; mso-table-rspace:0pt; }
+    img{ -ms-interpolation-mode:bicubic; }
+
+    /* RESET */
+    img{ border:0; height:auto; line-height:100%; outline:none; text-decoration:none; }
+    table{ border-collapse:collapse !important; }
+    body{ margin:0 !important; padding:0 !important; width:100% !important; }
+
+    /* MOBILE STYLES */
+    @media screen and (max-width:600px){
+      .mobile-center{ text-align:center !important; }
+      .stack-column{ display:block !important; width:100% !important; max-width:100% !important; }
+      .resp-padding{ padding:20px !important;align-items: center;align-self: center; }
+    }
+
+    /* GENERAL STYLES */
+    body{ font-family:'Archivo', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; background-color:#111111; }
+    .card{ background:#1c1c1c; border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,0.5); }
+    .btn{ padding:10px 50px; border-radius:999px; text-decoration:none; font-weight:600; }
+    .muted{ color:#9ca3af; }
+    .lead{ font-size:18px; line-height:26px; }
+    h1,h2,h3,p,td,span{ color:#f1f5f9; }
+  </style>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- PREHEADER (visible in inbox preview) -->
+  <div style="display:none; max-height:0; overflow:hidden; font-size:1px; line-height:1px; color:#fff;">Update available: performance improvements and new features. Tap to update.</div>
+
+  <table border="0" width="100%" cellspacing="0" cellpadding="0">
+    <tr>
+      <td align="center" style="padding:0px 10px;">
+
+        <!-- Container -->
+        <table width="600" border="0" cellpadding="0" cellspacing="0" class="card" style="width:100%; max-width:600px;">
+          <tr>
+            <td style="padding:28px;" class="resp-padding" align="center">
+
+              <!-- Header with app icon -->
+              <img src="https://res.cloudinary.com/dkeaizgbp/image/upload/v1758793798/szzt9siu37ejbh70conf.png" width="80" height="80" alt="App Icon" style="display:block; border-radius:16px;">
+
+              <!-- Spacer -->
+              <div style="height:20px; line-height:20px;">&nbsp;</div>
+
+              <!-- Title -->
+              <h1 style="margin:0; font-size:22px; line-height:28px; color:#ffffff; text-align: center;">A New Update is Here!</h1>
+
+              <!-- Short description -->
+              <p class="lead muted" style="margin:12px 0 18px 0; color:#d1d5db; text-align: center;">%UPDATE_DESC_HERE%</p>
+
+              <!-- Update button -->
+              <div style="height:15px; line-height:15px;">&nbsp;</div>
+              <a href="%UPDATE_LINK_HERE%" class="btn" style="background:#84cc16; color:#111111;">Update Now</a>
+              <div style="height:15px; line-height:15px;">&nbsp;</div>
+              <!-- Secondary actions / text -->
+              <p style="margin:20px 0 8px 0; font-size:13px; color:#9ca3af; text-align:center;">Update now for a seamless experience and smarter financial future.</p>
+
+              <!-- App icon + small footer -->
+              <table width="100%" cellpadding="0" cellspacing="0" style="margin-top:14px;">
+                <tr>
+                  <td align="center" style="padding-top:10px; border-top:1px solid #27272a;">
+                    <img src="https://res.cloudinary.com/dkeaizgbp/image/upload/v1758793798/szzt9siu37ejbh70conf.png" width="40" height="40" alt="App Icon" style="display:block; border-radius:10px;">
+                    <div style="height:8px;">&nbsp;</div>
+                    <div style="font-size:12px; color:#9ca3af;">Expense Tracker • © 2025</div>
+                    <div style="height:6px;">&nbsp;</div>
+                    <div style="font-size:11px; color:#9ca3af;">If you didn't expect this email, you can safely ignore it.</div>
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+        </table>
+        <!-- End container -->
+
+        <!-- Footer small print -->
+        <table width="600" border="0" cellpadding="0" cellspacing="0" style="width:100%; max-width:600px; margin-top:12px;">
+          <tr>
+            <td align="center" style="font-size:12px; color:#6b7280; padding:8px 16px;">
+              You are receiving this email because you installed Expense Tracker.
+            </td>
+          </tr>
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

@@ -1,0 +1,77 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/Archivo-Black.ttf",
+      "sha1": "28812a46d235370397449a63bc3b66cefcc4c7be"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-BlackItalic.ttf",
+      "sha1": "266553e51e21da24e5345566ab69bf528449bb06"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-Bold.ttf",
+      "sha1": "846d48c4b894a5a4e6a26de02b603d0996ff41f8"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-BoldItalic.ttf",
+      "sha1": "944740cbc85eee4f53c6e980a92f06215a4ceecc"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-ExtraBold.ttf",
+      "sha1": "0faac8db4851614255e39b75abc4e8fb7f8309d4"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-ExtraBoldItalic.ttf",
+      "sha1": "f1830bcd7e82be9bf1323ae018b2265cf321c64e"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-ExtraLight.ttf",
+      "sha1": "b8f870eafabceb781db7fce8531256d8fc8d5c16"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-ExtraLightItalic.ttf",
+      "sha1": "7c3fdbb5f1e060443599ca67888af83403d3aac0"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-Italic.ttf",
+      "sha1": "555b5542a2624f014977b42857d2d778e5dda0a6"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-Light.ttf",
+      "sha1": "fca745b3e5c2df0fd9efcbdfe982fe4c6d8fd6d4"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-LightItalic.ttf",
+      "sha1": "956e803d82a97746662c520d0ffc5fa1d75ff94f"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-Medium.ttf",
+      "sha1": "5771716cd62abaa15c5a1f177319454aa0e60f5d"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-MediumItalic.ttf",
+      "sha1": "433d0b90665de95de3ca1ec9f670127e083de187"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-Regular.ttf",
+      "sha1": "6f8d7ccd854044d192abc1f84701d829f2325942"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-SemiBold.ttf",
+      "sha1": "8595778767ec690719953316c1c0cac1fe6d2f81"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-SemiBoldItalic.ttf",
+      "sha1": "923567ee9d57ebc50203596a44938c1e3e302b5a"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-Thin.ttf",
+      "sha1": "720917747a5f6b6abc8b4bde1020725d6c1756e6"
+    },
+    {
+      "path": "src/assets/fonts/Archivo-ThinItalic.ttf",
+      "sha1": "38bb226e890484259fc0e1c9dca8ee87f347dd20"
+    }
+  ]
+}

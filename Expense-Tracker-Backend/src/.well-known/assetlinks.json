@@ -1,0 +1,14 @@
+[
+    {
+        "relation": ["delegate_permission/common.handle_all_urls"],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "com.arthsetu.expensetracker",
+            "sha256_cert_fingerprints":[
+                "D7:52:A2:BC:60:FB:33:70:1F:F0:CF:E5:CC:15:65:98:67:94:6B:BE:3B:EA:4E:98:9A:6C:2C:4E:DD:1C:B5:16",
+                "8A:77:C1:F5:8A:0C:0D:00:C6:9D:40:1F:98:98:F9:36:53:F4:89:04:1A:27:37:3E:65:E6:EC:BF:6E:9E:1B:08",
+                "EF:61:7A:58:F7:63:3D:62:A1:AA:73:E2:9A:D6:39:99:A0:DE:33:22:E9:26:72:5C:8E:64:B3:F8:5B:5D:06:81"
+            ]
+        }
+    }
+]

@@ -1,0 +1,8 @@
+{
+  "name": "ExpenseTracker",
+  "displayName": "ExpenseTracker",
+  "react-native-google-mobile-ads": {
+    "android_app_id": "ca-app-pub-6229975869182176~4215501231",
+    "ios_app_id": "ca-app-pub-6229975869182176~5985423063"
+  }
+}
